@@ -1,0 +1,2643 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "C:/Windows/System32/mingw32-make.exe.com"
+      - "C:/Windows/System32/mingw32-make.exe"
+      - "C:/Windows/mingw32-make.exe.com"
+      - "C:/Windows/mingw32-make.exe"
+      - "C:/Windows/System32/wbem/mingw32-make.exe.com"
+      - "C:/Windows/System32/wbem/mingw32-make.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe.com"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/mingw32-make.exe"
+      - "C:/Users/fdefelice/scoop/shims/mingw32-make.exe.com"
+      - "C:/Users/fdefelice/scoop/shims/mingw32-make.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe.com"
+    found: "C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Windows/System32/c++.com"
+      - "C:/Windows/System32/c++.exe"
+      - "C:/Windows/System32/c++"
+      - "C:/Windows/System32/g++.com"
+      - "C:/Windows/System32/g++.exe"
+      - "C:/Windows/System32/g++"
+      - "C:/Windows/System32/cl.com"
+      - "C:/Windows/System32/cl.exe"
+      - "C:/Windows/System32/cl"
+      - "C:/Windows/System32/bcc.com"
+      - "C:/Windows/System32/bcc.exe"
+      - "C:/Windows/System32/bcc"
+      - "C:/Windows/System32/icx.com"
+      - "C:/Windows/System32/icx.exe"
+      - "C:/Windows/System32/icx"
+      - "C:/Windows/System32/clang++.com"
+      - "C:/Windows/System32/clang++.exe"
+      - "C:/Windows/System32/clang++"
+      - "C:/Windows/c++.com"
+      - "C:/Windows/c++.exe"
+      - "C:/Windows/c++"
+      - "C:/Windows/g++.com"
+      - "C:/Windows/g++.exe"
+      - "C:/Windows/g++"
+      - "C:/Windows/cl.com"
+      - "C:/Windows/cl.exe"
+      - "C:/Windows/cl"
+      - "C:/Windows/bcc.com"
+      - "C:/Windows/bcc.exe"
+      - "C:/Windows/bcc"
+      - "C:/Windows/icx.com"
+      - "C:/Windows/icx.exe"
+      - "C:/Windows/icx"
+      - "C:/Windows/clang++.com"
+      - "C:/Windows/clang++.exe"
+      - "C:/Windows/clang++"
+      - "C:/Windows/System32/wbem/c++.com"
+      - "C:/Windows/System32/wbem/c++.exe"
+      - "C:/Windows/System32/wbem/c++"
+      - "C:/Windows/System32/wbem/g++.com"
+      - "C:/Windows/System32/wbem/g++.exe"
+      - "C:/Windows/System32/wbem/g++"
+      - "C:/Windows/System32/wbem/cl.com"
+      - "C:/Windows/System32/wbem/cl.exe"
+      - "C:/Windows/System32/wbem/cl"
+      - "C:/Windows/System32/wbem/bcc.com"
+      - "C:/Windows/System32/wbem/bcc.exe"
+      - "C:/Windows/System32/wbem/bcc"
+      - "C:/Windows/System32/wbem/icx.com"
+      - "C:/Windows/System32/wbem/icx.exe"
+      - "C:/Windows/System32/wbem/icx"
+      - "C:/Windows/System32/wbem/clang++.com"
+      - "C:/Windows/System32/wbem/clang++.exe"
+      - "C:/Windows/System32/wbem/clang++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++"
+      - "C:/Windows/System32/OpenSSH/c++.com"
+      - "C:/Windows/System32/OpenSSH/c++.exe"
+      - "C:/Windows/System32/OpenSSH/c++"
+      - "C:/Windows/System32/OpenSSH/g++.com"
+      - "C:/Windows/System32/OpenSSH/g++.exe"
+      - "C:/Windows/System32/OpenSSH/g++"
+      - "C:/Windows/System32/OpenSSH/cl.com"
+      - "C:/Windows/System32/OpenSSH/cl.exe"
+      - "C:/Windows/System32/OpenSSH/cl"
+      - "C:/Windows/System32/OpenSSH/bcc.com"
+      - "C:/Windows/System32/OpenSSH/bcc.exe"
+      - "C:/Windows/System32/OpenSSH/bcc"
+      - "C:/Windows/System32/OpenSSH/icx.com"
+      - "C:/Windows/System32/OpenSSH/icx.exe"
+      - "C:/Windows/System32/OpenSSH/icx"
+      - "C:/Windows/System32/OpenSSH/clang++.com"
+      - "C:/Windows/System32/OpenSSH/clang++.exe"
+      - "C:/Windows/System32/OpenSSH/clang++"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/c++.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/c++.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/c++"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/g++.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/g++.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/g++"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/cl.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/cl.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/cl"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/bcc.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/bcc.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/bcc"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/icx.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/icx.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/icx"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/clang++.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/clang++.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/clang++"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/c++.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/c++.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/c++"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/g++.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/g++.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/"
+    found: "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Users/fdefelice/scoop/apps/gcc/current/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe.cynet"
+      
+      The CXX compiler identification is GNU, found in:
+        C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/4.4.4/CompilerIdCXX/a.exe.cynet
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ar.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ranlib.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/strip.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ld.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/nm.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/objdump.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/objcopy.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/readelf.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/dlltool.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/addr2line.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/tapi"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/tapi"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/tapi"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/tapi"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/tapi.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/tapi.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/tapi"
+      - "C:/Users/fdefelice/scoop/shims/tapi.com"
+      - "C:/Users/fdefelice/scoop/shims/tapi.exe"
+      - "C:/Users/fdefelice/scoop/shims/tapi"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/tapi.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/tapi.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/tapi"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/tapi.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/tapi"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/tapi.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/tapi"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/tapi.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/tapi.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/tapi"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15.2"
+      - "C:/Windows/System32/gcc-ar-15.2.com"
+      - "C:/Windows/System32/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/gcc-ar-15.2"
+      - "C:/Windows/gcc-ar-15.2.com"
+      - "C:/Windows/gcc-ar-15.2.exe"
+      - "C:/Windows/gcc-ar-15.2"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15.2"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15.2"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15.2"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.2.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.2"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar-15"
+      - "C:/Windows/System32/gcc-ar-15.com"
+      - "C:/Windows/System32/gcc-ar-15.exe"
+      - "C:/Windows/System32/gcc-ar-15"
+      - "C:/Windows/gcc-ar-15.com"
+      - "C:/Windows/gcc-ar-15.exe"
+      - "C:/Windows/gcc-ar-15"
+      - "C:/Windows/System32/wbem/gcc-ar-15.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar-15"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar-15"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar-15"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar15"
+      - "C:/Windows/System32/gcc-ar15.com"
+      - "C:/Windows/System32/gcc-ar15.exe"
+      - "C:/Windows/System32/gcc-ar15"
+      - "C:/Windows/gcc-ar15.com"
+      - "C:/Windows/gcc-ar15.exe"
+      - "C:/Windows/gcc-ar15"
+      - "C:/Windows/System32/wbem/gcc-ar15.com"
+      - "C:/Windows/System32/wbem/gcc-ar15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar15.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar15.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ar15"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ar15"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar15.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar15.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ar15"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar15.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar15.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar15"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15.2"
+      - "C:/Windows/System32/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-15.2"
+      - "C:/Windows/gcc-ranlib-15.2.com"
+      - "C:/Windows/gcc-ranlib-15.2.exe"
+      - "C:/Windows/gcc-ranlib-15.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.2.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.2.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.2"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib-15"
+      - "C:/Windows/System32/gcc-ranlib-15.com"
+      - "C:/Windows/System32/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/gcc-ranlib-15"
+      - "C:/Windows/gcc-ranlib-15.com"
+      - "C:/Windows/gcc-ranlib-15.exe"
+      - "C:/Windows/gcc-ranlib-15"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib-15"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib-15"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib-15"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib15"
+      - "C:/Windows/System32/gcc-ranlib15.com"
+      - "C:/Windows/System32/gcc-ranlib15.exe"
+      - "C:/Windows/System32/gcc-ranlib15"
+      - "C:/Windows/gcc-ranlib15.com"
+      - "C:/Windows/gcc-ranlib15.exe"
+      - "C:/Windows/gcc-ranlib15"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/scoop/shims/gcc-ranlib15"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/gcc-ranlib15"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/gcc-ranlib15"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib15.com"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib15.exe"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib15"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/pnpm/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/bin/"
+      - "C:/Users/fdefelice/scoop/apps/nodejs/current/"
+      - "C:/Users/fdefelice/scoop/apps/openjdk17/current/bin/"
+      - "C:/Users/fdefelice/scoop/shims/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/fdefelice/AppData/Local/GitHubCopilotCLI/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/fdefelice/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/fdefelice/jdk-25_windows-x64_bin/jdk-25.0.5.0.3/bin/"
+      - "C:/Users/fdefelice/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/bin/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/sbin/"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/"
+      - "C:/Program Files (x86)/mqtt_temperaturetest/bin/"
+      - "C:/Program Files (x86)/mqtt_temperaturetest/sbin/"
+      - "C:/Program Files (x86)/mqtt_temperaturetest/"
+    searched_directories:
+      - "C:/Windows/System32/windres.com"
+      - "C:/Windows/System32/windres.exe"
+      - "C:/Windows/System32/windres"
+      - "C:/Windows/windres.com"
+      - "C:/Windows/windres.exe"
+      - "C:/Windows/windres"
+      - "C:/Windows/System32/wbem/windres.com"
+      - "C:/Windows/System32/wbem/windres.exe"
+      - "C:/Windows/System32/wbem/windres"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres"
+      - "C:/Windows/System32/OpenSSH/windres.com"
+      - "C:/Windows/System32/OpenSSH/windres.exe"
+      - "C:/Windows/System32/OpenSSH/windres"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/windres.com"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/windres.exe"
+      - "C:/Users/fdefelice/scoop/apps/openjdk21/current/bin/windres"
+      - "C:/Users/fdefelice/scoop/apps/gcc/current/bin/windres.com"
+    found: "C:/Users/fdefelice/scoop/apps/gcc/current/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/mqtt_temperaturetest"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/fdefelice/tools/winlibs/mingw64"
+        - "C:/Program Files (x86)/mqtt_temperaturetest"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3"
+      binary: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3'
+        
+        Run Build Command(s): C:/Users/fdefelice/tools/winlibs/mingw64/bin/cmake.exe -E env VERBOSE=1 C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe -f Makefile cmTC_1b7cc/fast
+        C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_1b7cc.dir\\build.make CMakeFiles/cmTC_1b7cc.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3'
+        Building CXX object CMakeFiles/cmTC_1b7cc.dir/CMakeCXXCompilerABI.cpp.obj
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\g++.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../src/configure --enable-languages=c,c++ --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --disable-multilib --prefix=/e/temp/gcc/dest --with-sysroot=/e/temp/gcc/dest --disable-libstdcxx-pch --disable-libstdcxx-verbose --disable-nls --disable-shared --disable-win32-registry --enable-threads=posix --enable-libgomp --with-zstd=/c/mingw
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\'
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_1b7cc.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\FDEFEL~1\\AppData\\Local\\Temp\\ccWDu0QA.s
+        GNU C++17 (GCC) version 15.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0"
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32"
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward"
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"
+        ignoring nonexistent directory "E:/temp/gcc/destE:/temp/gcc/dest/lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include"
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"
+        ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring nonexistent directory "E:/temp/gcc/dest/mingw/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\include
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include
+        End of search list.
+        Compiler executable checksum: 419cf508db631aa0badfb24fe07aa4e5
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\'
+         C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\FDEFEL~1\\AppData\\Local\\Temp\\ccWDu0QA.s
+        GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.45.1
+        COMPILER_PATH=C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.'
+        Linking CXX static library libcmTC_1b7cc.a
+        C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -P CMakeFiles\\cmTC_1b7cc.dir\\cmake_clean_target.cmake
+        C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_1b7cc.dir\\link.txt --verbose=1
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ar.exe qc libcmTC_1b7cc.a CMakeFiles/cmTC_1b7cc.dir/CMakeCXXCompilerABI.cpp.obj
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ranlib.exe libcmTC_1b7cc.a
+        mingw32-make[1]: Leaving directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/Users/fdefelice/scoop/apps/gcc/current/include]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+          add: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
+        end of search list found
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/current/include] ==> [C:/Users/fdefelice/scoop/apps/gcc/current/include]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0/x86_64-w64-mingw32]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0/backward]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        collapse include dir [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include] ==> [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/x86_64-w64-mingw32/include]
+        implicit include dirs: [C:/Users/fdefelice/scoop/apps/gcc/current/include;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0/x86_64-w64-mingw32;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/include/c++/15.2.0/backward;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/x86_64-w64-mingw32/15.2.0/include;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed;C:/Users/fdefelice/scoop/apps/gcc/15.2.0/x86_64-w64-mingw32/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/Users/fdefelice/tools/winlibs/mingw64/bin/cmake.exe -E env VERBOSE=1 C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe -f Makefile cmTC_1b7cc/fast]
+        ignore line: [C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_1b7cc.dir\\build.make CMakeFiles/cmTC_1b7cc.dir/build]
+        ignore line: [mingw32-make[1]: Entering directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3']
+        ignore line: [Building CXX object CMakeFiles/cmTC_1b7cc.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\g++.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../src/configure --enable-languages=c c++ --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --disable-multilib --prefix=/e/temp/gcc/dest --with-sysroot=/e/temp/gcc/dest --disable-libstdcxx-pch --disable-libstdcxx-verbose --disable-nls --disable-shared --disable-win32-registry --enable-threads=posix --enable-libgomp --with-zstd=/c/mingw]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\']
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_1b7cc.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\FDEFEL~1\\AppData\\Local\\Temp\\ccWDu0QA.s]
+        ignore line: [GNU C++17 (GCC) version 15.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0"]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward"]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"]
+        ignore line: [ignoring nonexistent directory "E:/temp/gcc/destE:/temp/gcc/dest/lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include"]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "C:/Users/fdefelice/scoop/apps/gcc/15.2.0/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "E:/temp/gcc/dest/mingw/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\include]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 419cf508db631aa0badfb24fe07aa4e5]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\']
+        ignore line: [ C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\FDEFEL~1\\AppData\\Local\\Temp\\ccWDu0QA.s]
+        ignore line: [GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.45.1]
+        ignore line: [COMPILER_PATH=C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../libexec/gcc/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/fdefelice/scoop/apps/gcc/15.2.0/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_1b7cc.dir\\CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX static library libcmTC_1b7cc.a]
+        ignore line: [C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -P CMakeFiles\\cmTC_1b7cc.dir\\cmake_clean_target.cmake]
+        ignore line: [C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_1b7cc.dir\\link.txt --verbose=1]
+        ignore line: [C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ar.exe qc libcmTC_1b7cc.a CMakeFiles/cmTC_1b7cc.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ranlib.exe libcmTC_1b7cc.a]
+        ignore line: [mingw32-make[1]: Leaving directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-bwznx3']
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "C:/Users/fdefelice/scoop/apps/boost/current/lib/cmake/Boost-1.92.0/BoostConfig.cmake:126 (find_package)"
+      - "C:/Users/fdefelice/scoop/apps/boost/current/lib/cmake/Boost-1.92.0/BoostConfig.cmake:177 (boost_find_component)"
+      - "CMakeLists.txt:5 (find_package)"
+    name: "boost_headers"
+    configs:
+      -
+        filename: "boost_headers.cps"
+        kind: "cps"
+      -
+        filename: "boost_headersConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "boost_headers-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "1.92.0"
+      version_complete: "1.92.0"
+      exact: true
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      hints:
+        - "C:/Users/fdefelice/scoop/apps/boost/current/lib/cmake"
+      names:
+        - "boost_headers"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/boost_headersConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/boost_headers-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/lib/cps/boost_headers.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/share/cps/boost_headers.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/boost_headersConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/boost_headers-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cps/boost_headers.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/share/cps/boost_headers.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_headers-1.92.0/boost_headersConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "C:/Users/fdefelice/scoop/apps/boost/current/lib/cmake/boost_headers-1.92.0/boost_headers-config.cmake"
+      mode: "config"
+      version: "1.92.0"
+    search_context:
+      package_stack:
+        -
+          package_paths:
+            - "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current"
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/mqtt_temperaturetest"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/fdefelice/tools/winlibs/mingw64"
+        - "C:/Program Files (x86)/mqtt_temperaturetest"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:5 (find_package)"
+    name: "Boost"
+    configs:
+      -
+        filename: "Boost.cps"
+        kind: "cps"
+      -
+        filename: "boost.cps"
+        kind: "cps"
+      -
+        filename: "BoostConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "boost-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "1.92"
+      version_complete: "1.92"
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Boost"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/lib/cps/Boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/lib/cps/boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/share/cps/Boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/pkgRedirects/share/cps/boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/boost/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/boost/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cps/Boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cps/boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/share/cps/Boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/share/cps/boost.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_zlib-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_zlib-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_wserialization-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_wserialization-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_wave-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_wave-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_url-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_url-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_unit_test_framework-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_unit_test_framework-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_type_erasure-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_type_erasure-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_timer-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_timer-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_thread-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_thread-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_test_exec_monitor-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_test_exec_monitor-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_system-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_system-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_windbg_cached-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_windbg_cached-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_windbg-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_windbg-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_noop-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_noop-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_from_exception-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_from_exception-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_dump-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_stacktrace_dump-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_serialization-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_serialization-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_regex_old-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_regex_old-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_regex-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_regex-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_random-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_random-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_python-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_python-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_program_options-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_program_options-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_process-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_process-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_prg_exec_monitor-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_prg_exec_monitor-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_numpy-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_numpy-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_nowide-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_nowide-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1l-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1l-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1f-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1f-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_tr1-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99l-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99l-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99f-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99f-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math_c99-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_math-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_log_setup-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_log_setup-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_log-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_log-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_locale-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_locale-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_json-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_json-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_iostreams-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_iostreams-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_headers-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_headers-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_graph_parallel-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_graph_parallel-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_graph-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_graph-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_filesystem-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_filesystem-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_fiber-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_fiber-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_exception-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_exception-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_date_time-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_date_time-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_coroutine-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_coroutine-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_contract-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_contract-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_context-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_context-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_container-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_container-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_chrono-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_chrono-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_charconv-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_charconv-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_bzip2-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_bzip2-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_atomic-1.92.0/BoostConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:\\Users\\fdefelice\\scoop\\apps\\boost\\current/lib/cmake/boost_atomic-1.92.0/boost-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "C:/Users/fdefelice/scoop/apps/boost/current/lib/cmake/Boost-1.92.0/BoostConfig.cmake"
+      mode: "config"
+      version: "1.92.0"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Windows\\system32"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk21\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\pnpm\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\nodejs\\current"
+        - "C:\\Users\\fdefelice\\scoop\\apps\\openjdk17\\current\\bin"
+        - "C:\\Users\\fdefelice\\scoop\\shims"
+        - "C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\GitHubCopilotCLI\\"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\fdefelice\\jdk-25_windows-x64_bin\\jdk-25.0.5.0.3\\bin"
+        - "c:\\Users\\fdefelice\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\fdefelice\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/mqtt_temperaturetest"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/fdefelice/tools/winlibs/mingw64"
+        - "C:/Program Files (x86)/mqtt_temperaturetest"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "C:/Users/fdefelice/tools/winlibs/mingw64/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:6 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-n55cqo"
+      binary: "C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-n55cqo"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-n55cqo'
+        
+        Run Build Command(s): C:/Users/fdefelice/tools/winlibs/mingw64/bin/cmake.exe -E env VERBOSE=1 C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe -f Makefile cmTC_8051f/fast
+        C:/Users/fdefelice/tools/winlibs/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_8051f.dir\\build.make CMakeFiles/cmTC_8051f.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-n55cqo'
+        Building CXX object CMakeFiles/cmTC_8051f.dir/src.cxx.obj
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\g++.exe -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles\\cmTC_8051f.dir\\src.cxx.obj -c C:\\Users\\fdefelice\\Documents\\mqtt-temperaturetest\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n55cqo\\src.cxx
+        Linking CXX static library libcmTC_8051f.a
+        C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -P CMakeFiles\\cmTC_8051f.dir\\cmake_clean_target.cmake
+        C:\\Users\\fdefelice\\tools\\winlibs\\mingw64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_8051f.dir\\link.txt --verbose=1
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ar.exe qc libcmTC_8051f.a CMakeFiles/cmTC_8051f.dir/src.cxx.obj
+        C:\\Users\\fdefelice\\scoop\\apps\\gcc\\current\\bin\\ranlib.exe libcmTC_8051f.a
+        mingw32-make[1]: Leaving directory 'C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/CMakeScratch/TryCompile-n55cqo'
+        
+      exitCode: 0
+...

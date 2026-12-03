@@ -1,0 +1,4 @@
+C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/mqtt-publisher.dir
+C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/mqtt-subscriber.dir
+C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/edit_cache.dir
+C:/Users/fdefelice/Documents/mqtt-temperaturetest/build/CMakeFiles/rebuild_cache.dir
